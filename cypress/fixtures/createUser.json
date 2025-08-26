@@ -1,0 +1,13 @@
+{
+    "newUserDevice": {
+        "userId": "test_cypress",
+        "firstName": "Test",
+        "lastName": "Cypress",
+        "email": "device@example.com",
+        "phone": "3030303030",
+        "birthDate": "2025-08-30",
+        "position": "SUPER-ADMIN",
+        "profileImage": "IQURI_LOGO.png",
+        "useFixture": false
+    }
+}
